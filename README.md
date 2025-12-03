@@ -1,4 +1,4 @@
-# DRK-CODES-
+# hicham528
 # 💫 About Me:
 Hi!<br> I'm Hicham drakech,<br> a passionate **BTS Accounting & Management student** from Morocco. I enjoy exploring **web development, React, and UI design**.  <br><br>- 🔭 Currently working on personal projects using **React, TailwindCSS, and Vite**<br>- 🌱 Learning **full-stack development** and modern frontend tools<br>- 💬 Ask me about **JavaScript, React, and Git**<br>- 📫 How to reach me: [hichamcodes71@gmail.com]
 
